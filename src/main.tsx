@@ -6,7 +6,9 @@ import { registerSW } from 'virtual:pwa-register'
 
 const updateSW = registerSW({
   onNeedRefresh() {},
-  onOfflineReady() {},
+  onOfflineReady() {
+    console.log('App is ready to work offline')
+  },
 })
 
 createRoot(document.getElementById('root')!).render(
