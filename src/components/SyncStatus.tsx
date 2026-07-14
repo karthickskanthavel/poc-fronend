@@ -1,6 +1,6 @@
 import { useEffect, useState } from "react";
 import { getAllSubmissions } from "../lib/db";
-import { onQueueChange } from "../lib/SyncEvents";
+import { onQueueChange } from "../lib/syncEvents";
 import { useOnlineStatus } from "../hooks/useOnlineStatus";
 import "./SyncStatus.css";
 
